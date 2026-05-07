@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "name": "Administrador",
+      "email": "admin@barbearia.com",
+      "passwordHash": "$2b$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "admin",
+      "phone": "(11) 99999-0001",
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "barber-001",
+      "name": "João Barbeiro",
+      "email": "joao@barbearia.com",
+      "passwordHash": "$2b$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "barber",
+      "phone": "(11) 99999-0002",
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "barber-002",
+      "name": "Carlos Barbeiro",
+      "email": "carlos@barbearia.com",
+      "passwordHash": "$2b$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "barber",
+      "phone": "(11) 99999-0003",
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-001",
+      "name": "Corte Masculino",
+      "description": "Corte de cabelo masculino com tesoura e máquina",
+      "duration": 30,
+      "price": 35.00,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "svc-002",
+      "name": "Barba",
+      "description": "Modelagem e aparação de barba com navalha",
+      "duration": 20,
+      "price": 25.00,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "svc-003",
+      "name": "Corte + Barba",
+      "description": "Combo completo: corte de cabelo e barba",
+      "duration": 50,
+      "price": 55.00,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "svc-004",
+      "name": "Sobrancelha",
+      "description": "Design e aparação de sobrancelha",
+      "duration": 15,
+      "price": 15.00,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "svc-005",
+      "name": "Hidratação",
+      "description": "Hidratação capilar com produtos profissionais",
+      "duration": 40,
+      "price": 45.00,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "appointments": [],
+  "barbershop": {
+    "name": "Barbearia Premium",
+    "address": "Rua das Flores, 123 - Centro",
+    "phone": "(11) 3333-4444",
+    "openTime": "09:00",
+    "closeTime": "19:00",
+    "workDays": [1, 2, 3, 4, 5, 6]
+  }
+}
